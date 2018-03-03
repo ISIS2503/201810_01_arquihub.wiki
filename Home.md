@@ -5,3 +5,5 @@
 ![modelo conceptual](https://github.com/ISIS2503/201810_01_arquihub/blob/master/wiki/esquema.jpeg)
 ## Modelo conceptual actualizado
 ![modelo conceptual actualizado](https://raw.githubusercontent.com/ISIS2503/201810_01_arquihub/master/wiki/uml.png)
+## Diagrama de URI V1
+![Diagrama de URI V1](https://raw.githubusercontent.com/ISIS2503/201810_01_arquihub/master/wiki/Diagrama%20de%20URI.jpg)
