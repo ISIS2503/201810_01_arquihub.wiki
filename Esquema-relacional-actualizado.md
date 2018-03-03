@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/ISIS2503/201810_01_arquihub/master/wiki/uml.png)
